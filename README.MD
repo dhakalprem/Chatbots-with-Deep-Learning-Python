@@ -11,7 +11,8 @@ Data serialization and deployment
 
 Below is a breakdown of the libraries you mentioned and how they fit into a production-level chatbot.
 
-🧠 1️⃣ NLP & Text Processing
+🧠 1️⃣ NLP and Text Processing
+
 📚 NLTK
 
 Used for:
@@ -60,7 +61,8 @@ Counter(tokens)
 Suppress TensorFlow warnings
 Cleaner console output
 
-📊 2️⃣ Data Handling & Math
+📊 2️⃣ Data Handling and Math
+
 🔢 NumPy
 
 Vector operations
@@ -85,6 +87,7 @@ Timestamp conversations
 Logging chatbot usage
 
 🌐 3️⃣ External Knowledge Sources
+
 🌍 Wikipedia (API use)
 
 Retrieve factual responses
@@ -106,6 +109,7 @@ Store data in S3
 Use Lambda for serverless deployment
 
 🧠 4️⃣ Deep Learning Framework
+
 🧠 Keras
 
 High-level API for neural networks.
@@ -115,6 +119,7 @@ High-level API for neural networks.
 Backend engine for training & deployment.
 
 🏗 Advanced Chatbot Architecture
+
 User Input
     ↓
 Text Cleaning (re, string, unicodedata)
@@ -132,6 +137,7 @@ Response Generation
 Store Logs (JSON / Pickle / AWS S3)
 
 🧠 Model Types You Can Build
+
 🔹 1️⃣ Intent Classification Chatbot
 
 Dense neural networks
